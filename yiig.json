@@ -100,11 +100,18 @@
         "pools": {
             "relentless-endurance": {
                 "name": "Relentless Endurance",
-                "add": 1
+                "add": 1,
+                "refresh": {
+                    "longrest": "*"
+                }
             },
             "adrenaline-rush": {
                 "name": "Adrenaline Rush",
-                "add": 3
+                "add": 3,
+                "refresh": {
+                    "longrest": "*",
+                    "shortrest": "*"
+                }
             }
         },
         "actions": [
@@ -208,7 +215,10 @@
                     "pools": {
                         "bardic": {
                             "name": "Bardic Inspiration",
-                            "add": "$chr"
+                            "add": "$chr",
+                            "refresh": {
+                                "longrest": "*"
+                            }
                         } 
                     },
                     "casting": {
@@ -559,6 +569,13 @@
                             "description": "You regain all of your expended uses of Bardic Inspiration when you finish a short or long rest. In addition, you can expend a spell slot (no action required) to regain one expended use of Bardic Inspiration."
                         }
                     ],
+                    "pools": {
+                        "bardic": {
+                            "refresh": {
+                                "shortrest": "*"
+                            }
+                        }
+                    },
                     "casting": {
                         "spellslots": {
                             "third": 2
@@ -800,7 +817,10 @@
                         "pools": {
                             "beguiling-magic": {
                                 "name": "Beguiling Magic",
-                                "add": 1
+                                "add": 1,
+                                "refresh": {
+                                    "longrest": "*"
+                                }
                             }
                         },
                         "casting": {
@@ -872,7 +892,10 @@
                         "pools": {
                             "mantle-of-majesty": {
                                 "name": "Mantle of Majesty",
-                                "add": 1
+                                "add": 1,
+                                "refresh": {
+                                    "longrest": "*"
+                                }
                             }
                         },
                         "casting": {
@@ -922,6 +945,7 @@
                 "cost": {
                     "gp": 2
                 },
+                "quantity": null,
                 "description": "",
                 "equipped": true,
                 "grants": {
@@ -963,6 +987,7 @@
                 "cost": {
                     "sp": 1
                 },
+                "quantity": null,
                 "description": "",
                 "equipped": true,
                 "params": {
@@ -1015,6 +1040,7 @@
                 "cost": {
                     "gp": 10
                 },
+                "quantity": null,
                 "description": "A cool leather duster which, despite being fully open at the front, gives pretty decent protection.",
                 "equipped": true,
                 "params": {
@@ -1031,6 +1057,7 @@
                 "cost": {
                     "gp": 2
                 },
+                "quantity": null,
                 "description": "Tight trousers, chunky boots, no underwear. Classic.",
                 "equipped": true
             },
@@ -1043,6 +1070,7 @@
                 "cost": {
                     "gp": 15
                 },
+                "quantity": null,
                 "description": "This small box contains a variety of papers and parchments, pens and inks, seals and sealing wax, gold and silver leaf, and other supplies necessary to create convincing forgeries of physical documents. Proficiency with this kit lets you add your proficiency bonus to any Ability Checks you make to create a physical forgery of a document.",
                 "equipped": false,
                 "params": {
@@ -1058,6 +1086,7 @@
                 "cost": {
                     "cp": 0
                 },
+                "quantity": null,
                 "description": "Bones of a dead nun (hottie) whose ghost asked me to take her remains to the abbey so she can pass on.",
                 "equipped": false
             },
@@ -1070,6 +1099,7 @@
                 "cost": {
                     "gp": 25
                 },
+                "quantity": null,
                 "description": "This pouch of cosmetics, hair dye, and small props lets you create disguises that change your physical appearance. Proficiency with this kit lets you add your proficiency bonus to any Ability Checks you make to create a visual disguise.",
                 "equipped": false
             },
@@ -1082,6 +1112,7 @@
                 "cost": {
                     "gp": 1
                 },
+                "quantity": null,
                 "description": "Can be slept in",
                 "equipped": false
             },
@@ -1094,6 +1125,7 @@
                 "cost": {
                     "sp": 2
                 },
+                "quantity": null,
                 "description": "A waterskin can hold up to 4 pints of liquid.",
                 "equipped": false,
                 "params": {
@@ -1130,6 +1162,7 @@
                 "cost": {
                     "gp": 25
                 },
+                "quantity": null,
                 "equipped": false,
                 "description": "A book of hymns dedicated to the Morning Lord, stolen from the Castle Ravenloft library."
             },
@@ -1138,6 +1171,7 @@
                 "type": "consumable",
                 "weight": null,
                 "cost": null,
+                "quantity": 1,
                 "equipped": true,
                 "description": "A song Yi'ig wrote to commemorate Sister Maria (aka Ghost Babe), and perfected with the help of Amorast of Argynvostholt",
                 "grants": {
@@ -1151,9 +1185,6 @@
                             "description": "Restore an ally from death saves to 1hp."
                         }
                     ]
-                },
-                "params": {
-                    "quantity": 1
                 }
             }
         ]

@@ -139,8 +139,7 @@
             "description": "Thanks to your noble birth, people are inclined to think the best of you. You are welcome in high society, and people assume you have the right to be wherever you are. The common folk make every effort to accommodate you and avoid your displeasure, and other people of high birth treat you as a member of the same social sphere. You can secure an audience with a local noble if you need to."
         }
     },
-    "custom": {
-    },
+    "custom": {},
     "class": {
         "druid": {
             "name": "druid",
@@ -226,7 +225,7 @@
                                     }
                                 },
                                 "time": {
-                                    "type": "action",
+                                    "type": "bonusaction",
                                     "amount": 1
                                 },
                                 "duration": {
@@ -350,7 +349,10 @@
                         "wildshape": {
                             "name": "Wild Shape",
                             "description": "Starting at second level, you can use your action to magically assume the shape of a beast that you have seen before. You can use this feature twice.",
-                            "add": 2
+                            "add": 2,
+                            "refresh": {
+                                "longrest": "*"
+                            }
                         }
                     },
                     "actions": [
@@ -686,7 +688,10 @@
                         "pools": {
                             "guiding-bolt": {
                                 "name": "Guiding Bolt",
-                                "add": 3
+                                "add": 3,
+                                "refresh": {
+                                    "longrest": "*"
+                                }
                             }
                         },
                         "casting": {
@@ -770,7 +775,10 @@
                         "pools": {
                             "floral-omen": {
                                 "name": "Floral Omen",
-                                "add": 3
+                                "add": 3,
+                                "refresh": {
+                                    "longrest": "*"
+                                }
                             }
                         }
                     }
@@ -796,10 +804,12 @@
                 "cost": {
                     "gp": 20
                 },
+                "quantity": null,
                 "description": "You gain a +1 bonus to AC while you wear this armor. You are considered proficient with this armor even if you lack proficiency with medium armor.",
                 "equipped": true,
                 "params": {
                     "type": "medium",
+                    "ac": 13,
                     "bonus": 1
                 }
             },
@@ -812,8 +822,9 @@
                 "cost": {
                     "gp": 10
                 },
+                "quantity": null,
                 "description": "The breastplate and shoulder protectors of this armor are made of leather that has been stiffened by being boiled in oil. The rest of the armor is made of softer and more flexible materials.",
-                "equipped": true,
+                "equipped": false,
                 "params": {
                     "type": "light",
                     "ac": 11
@@ -828,6 +839,7 @@
                 "cost": {
                     "gp": 15
                 },
+                "quantity": null,
                 "description": "This set of clothes is designed specifically to be expensive and to show it, including fancy, tailored clothes in whatever fashion happens to be the current style in the courts of the nobles. Precious metals and gems could be worked into the clothing.",
                 "equipped": true
             },
@@ -836,6 +848,7 @@
                 "type": "clothing",
                 "weight": null,
                 "cost": null,
+                "quantity": null,
                 "description": "Leaves tracks of any medium humanoid.",
                 "equipped": true
             },
@@ -848,6 +861,7 @@
                 "cost": {
                     "sp": 1
                 },
+                "quantity": null,
                 "description": "Proficiency with a Sling allows you to add your proficiency bonus to the attack roll for any attack you make with it.",
                 "equipped": true,
                 "grants": {
@@ -884,6 +898,7 @@
                 "type": "weapon",
                 "weight": 4,
                 "cost": null,
+                "quantity": null,
                 "description": "The crystal at the end of this staff glows when ergonite is close. Its brightness is proportional to the potency and proximity of the ergonite.",
                 "equipped": true,
                 "grants": {
@@ -926,6 +941,7 @@
                 "type": "consumable",
                 "weight": null,
                 "cost": "180g",
+                "quantity": 9,
                 "description": "Single use, augments Magic Stone to deal 2d6 fire damage in 10ft radius (in addition to normal damage)",
                 "equipped": true,
                 "grants": {
@@ -949,6 +965,7 @@
                 "type": "misc",
                 "weight": null,
                 "cost": null,
+                "quantity": 1,
                 "description": "A reminder of home",
                 "equipped": false
             },
@@ -957,6 +974,7 @@
                 "type": "misc",
                 "weight": null,
                 "cost": null,
+                "quantity": null,
                 "description": "Sales receipts for ergonite, mentions of a mining group, Duke was involved",
                 "equipped": false
             }
