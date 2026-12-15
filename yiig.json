@@ -968,12 +968,16 @@
                                     "maxrange": 60
                                 }
                             },
-                            "damage": {
-                                "type": "piercing",
-                                "dice": {
-                                    "d4": 1
+                            "damage": [
+                                {
+                                    "type": "piercing",
+                                    "dice": {
+                                        "die": "d4",
+                                        "quantity": 1
+                                    },
+                                    "modifier": true
                                 }
-                            }
+                            ]
                         }
                     ]
                 }
@@ -990,21 +994,6 @@
                 "quantity": null,
                 "description": "",
                 "equipped": true,
-                "params": {
-                    "weapontype": "simple",
-                    "attacktype": "ranged",
-                    "distance": {
-                        "reach": 0,
-                        "range": 30,
-                        "maxrange": 120
-                    },
-                    "damage": {
-                        "type": "bludgeoning",
-                        "dice": {
-                            "d4": 1
-                        }
-                    }
-                },
                 "grants": {
                     "attacks": [
                         {
@@ -1021,12 +1010,16 @@
                                 "range": 30,
                                 "maxrange": 120
                             },
-                            "damage": {
-                                "type": "bludgeoning",
-                                "dice": {
-                                    "d4": 1
+                            "damage": [
+                                {
+                                    "type": "bludgeoning",
+                                    "dice": {
+                                        "die": "d4",
+                                        "quantity": 1
+                                    },
+                                    "modifier": true
                                 }
-                            }
+                            ]
                         }
                     ]
                 }

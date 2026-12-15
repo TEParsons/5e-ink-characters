@@ -573,12 +573,16 @@
                                     "maxrange": 60
                                 }
                             },
-                            "damage": {
-                                "type": "piercing",
-                                "dice": {
-                                    "d8": 1
+                            "damage": [
+                                {
+                                    "type": "piercing",
+                                    "dice": {
+                                        "die": "d8",
+                                        "quantity": 1
+                                    },
+                                    "modifier": true
                                 }
-                            },
+                            ],
                             "ammunition": {
                                 "total": 20,
                                 "current": 20
@@ -619,12 +623,16 @@
                                     "maxrange": 60
                                 }
                             },
-                            "damage": {
-                                "type": "piercing",
-                                "dice": {
-                                    "d8": 1
+                            "damage": [
+                                {
+                                    "type": "piercing",
+                                    "dice": {
+                                        "die": "d8",
+                                        "quantity": 1
+                                    },
+                                    "modifier": true
                                 }
-                            }
+                            ]
                         }
                     ]
                 }
@@ -661,12 +669,16 @@
                                     "maxrange": 120
                                 }
                             },
-                            "damage": {
-                                "type": "piercing",
-                                "dice": {
-                                    "d6": 1
+                            "damage": [
+                                {
+                                    "type": "piercing",
+                                    "dice": {
+                                        "die": "d6",
+                                        "quantity": 1
+                                    },
+                                    "modifier": true
                                 }
-                            }
+                            ]
                         }
                     ]
                 }

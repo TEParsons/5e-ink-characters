@@ -881,12 +881,16 @@
                                 "range": 30,
                                 "maxrange": 120
                             },
-                            "damage": {
-                                "type": "bludgeoning",
-                                "dice": {
-                                    "d4": 1
+                            "damage": [
+                                {
+                                    "type": "bludgeoning",
+                                    "dice": {
+                                        "die": "d4",
+                                        "quantity": 1
+                                    },
+                                    "modifier": true
                                 }
-                            },
+                            ],
                             "ammunition": {
                                 "total": 20,
                                 "current": 20
@@ -928,12 +932,16 @@
                                 "range": 0,
                                 "maxrange": 0
                             },
-                            "damage": {
-                                "type": "bludgeoning",
-                                "dice": {
-                                    "d6": 1
+                            "damage": [
+                                {
+                                    "type": "bludgeoning",
+                                    "dice": {
+                                        "die": "d6",
+                                        "quantity": 1
+                                    },
+                                    "modifier": true
                                 }
-                            }
+                            ]
                         }
                     ]
                 }
