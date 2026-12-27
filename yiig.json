@@ -219,7 +219,7 @@
                             "refresh": {
                                 "longrest": "*"
                             }
-                        } 
+                        }
                     },
                     "casting": {
                         "spellslots": {
@@ -229,11 +229,9 @@
                             {
                                 "name": "Starry Wisp",
                                 "level": "cantrip",
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "distance": 60,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -252,11 +250,9 @@
                             {
                                 "name": "Prestidigitation",
                                 "level": "cantrip",
-                                "range": {
-                                    "distance": 10,
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "distance": 10,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -280,17 +276,20 @@
                             {
                                 "name": "Color Spray",
                                 "level": "first",
-                                "range": {
-                                    "distance": "self",
-                                    "aoe": {
-                                        "cone": 15
-                                    }
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "cone",
+                                    "size": 15
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S", "M"],
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "instantaneous"
                                 },
@@ -300,17 +299,18 @@
                             {
                                 "name": "Feather Fall",
                                 "level": "first",
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "targets": 5
-                                    }
+                                "distance": 60,
+                                "aoe": {
+                                    "targets": 5
                                 },
                                 "time": {
                                     "type": "reaction",
                                     "amount": 1
                                 },
-                                "components": ["V", "M"],
+                                "components": [
+                                    "V",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "dispell",
                                     "maximum": {
@@ -323,22 +323,21 @@
                             {
                                 "name": "Thunderwave",
                                 "level": "first",
-                                "range": {
-                                    "distance": "self",
-                                    "aoe": {
-                                        "cube": 15
-                                    }
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "cube",
+                                    "size": 15
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S"],
+                                "components": [
+                                    "V",
+                                    "S"
+                                ],
                                 "duration": {
-                                    "type": "dispell",
-                                    "maximum": {
-                                        "minutes": 1
-                                    }
+                                    "type": "instantaneous"
                                 },
                                 "school": "evocation",
                                 "upcast": "The damage increases by 1d8 for each spell slot level above 1.",
@@ -347,17 +346,18 @@
                             {
                                 "name": "Faerie Fire",
                                 "level": "first",
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "cube": 20
-                                    }
+                                "distance": 60,
+                                "aoe": {
+                                    "type": "cube",
+                                    "size": 20
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V"],
+                                "components": [
+                                    "V"
+                                ],
                                 "duration": {
                                     "type": "concentration",
                                     "maximum": {
@@ -418,15 +418,17 @@
                             {
                                 "name": "Dissonant Whispers",
                                 "level": "first",
-                                "range": {
-                                    "distance": 60,
-                                    "target": 1
+                                "distance": 60,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V"],
+                                "components": [
+                                    "V"
+                                ],
                                 "duration": {
                                     "type": "instantaneous"
                                 },
@@ -460,17 +462,19 @@
                             {
                                 "name": "Magic Mouth",
                                 "level": "second",
-                                "range": {
-                                    "distance": 30,
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "distance": 30,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S", "M"],
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "dispell",
                                     "maximum": {
@@ -508,17 +512,20 @@
                             {
                                 "name": "Dancing Lights",
                                 "level": "cantrip",
-                                "range": {
-                                    "distance": 120,
-                                    "aoe": {
-                                        "radius": 20
-                                    }
+                                "distance": 120,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 20
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S", "M"],
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "concentration",
                                     "maximum": {
@@ -533,17 +540,19 @@
                             {
                                 "name": "Calm Emotions",
                                 "level": "second",
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "radius": 20
-                                    }
+                                "distance": 60,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 20
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S"],
+                                "components": [
+                                    "V",
+                                    "S"
+                                ],
                                 "duration": {
                                     "type": "concentration"
                                 },
@@ -584,17 +593,19 @@
                             {
                                 "name": "Major Image",
                                 "level": "third",
-                                "range": {
-                                    "distance": "self",
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "distance": 120,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S", "M"],
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "concentration",
                                     "maximum": {
@@ -632,17 +643,20 @@
                             {
                                 "name": "Fear",
                                 "level": "third",
-                                "range": {
-                                    "distance": "self",
-                                    "aoe": {
-                                        "cone": 30
-                                    }
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "cone",
+                                    "size": 30
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S", "M"],
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "concentration",
                                     "maximum": {
@@ -669,17 +683,20 @@
                             {
                                 "name": "Hallucinatory Terrain",
                                 "level": "fourth",
-                                "range": {
-                                    "distance": 300,
-                                    "aoe": {
-                                        "cube": 150
-                                    }
+                                "distance": 300,
+                                "aoe": {
+                                    "type": "cube",
+                                    "size": 150
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S", "M"],
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "dispell",
                                     "maximum": {
@@ -714,17 +731,21 @@
                             {
                                 "name": "Enthrall",
                                 "level": "second",
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "targets": "visible"
-                                    }
+                                "distance": 60,
+                                "aoe": {
+                                    "targets": "*",
+                                    "requires": [
+                                        "visible"
+                                    ]
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S"],
+                                "components": [
+                                    "V",
+                                    "S"
+                                ],
                                 "duration": {
                                     "type": "concentration"
                                 },
@@ -752,17 +773,20 @@
                             {
                                 "name": "Confusion",
                                 "level": "fourth",
-                                "range": {
-                                    "distance": 90,
-                                    "aoe": {
-                                        "radius": 10
-                                    }
+                                "distance": 90,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 10
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S", "M"],
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
                                 "duration": {
                                     "type": "concentration",
                                     "maximum": {
@@ -776,17 +800,18 @@
                             {
                                 "name": "Animate Objects",
                                 "level": "fifth",
-                                "range": {
-                                    "distance": 120,
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "distance": 120,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "components": ["V", "S"],
+                                "components": [
+                                    "V",
+                                    "S"
+                                ],
                                 "duration": {
                                     "type": "concentration"
                                 },
@@ -832,7 +857,10 @@
                                         "type": "action",
                                         "amount": 1
                                     },
-                                    "components": ["V", "S"],
+                                    "components": [
+                                        "V",
+                                        "S"
+                                    ],
                                     "duration": {
                                         "type": "dispell",
                                         "maximum": {
@@ -840,7 +868,11 @@
                                         }
                                     },
                                     "school": "enchantment",
-                                    "description": "One Humanoid you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1."
+                                    "description": "One Humanoid you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
+                                    "distance": 30,
+                                    "aoe": {
+                                        "targets": 1
+                                    }
                                 },
                                 {
                                     "name": "Mirror Image",
@@ -849,7 +881,10 @@
                                         "type": "action",
                                         "amount": 1
                                     },
-                                    "components": ["V", "S"],
+                                    "components": [
+                                        "V",
+                                        "S"
+                                    ],
                                     "duration": {
                                         "type": "dispell",
                                         "maximum": {
@@ -857,7 +892,11 @@
                                         }
                                     },
                                     "school": "illusion",
-                                    "description": "Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it's impossible to track which image is real.\nEach time a creature hits you with an attack roll during the spell's duration, roll a d6 for each of your remaining duplicates. If any of the d6s rolls a 3 or higher, one of the duplicates is hit instead of you, and the duplicate is destroyed. The duplicates otherwise ignore all other damage and effects. The spell ends when all three duplicates are destroyed.\nA creature is unaffected by this spell if it has the Blinded condition, Blindsight, or Truesight."
+                                    "description": "Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it's impossible to track which image is real.\nEach time a creature hits you with an attack roll during the spell's duration, roll a d6 for each of your remaining duplicates. If any of the d6s rolls a 3 or higher, one of the duplicates is hit instead of you, and the duplicate is destroyed. The duplicates otherwise ignore all other damage and effects. The spell ends when all three duplicates are destroyed.\nA creature is unaffected by this spell if it has the Blinded condition, Blindsight, or Truesight.",
+                                    "distance": 0,
+                                    "aoe": {
+                                        "type": "self"
+                                    }
                                 }
                             ]
                         }
@@ -903,17 +942,17 @@
                                 {
                                     "name": "Command",
                                     "level": "first",
-                                    "range": {
-                                        "distance": 60,
-                                        "aoe": {
-                                            "target": 1
-                                        }
+                                    "distance": 60,
+                                    "aoe": {
+                                        "targets": 1
                                     },
                                     "time": {
                                         "type": "action",
                                         "amount": 1
                                     },
-                                    "components": ["V"],
+                                    "components": [
+                                        "V"
+                                    ],
                                     "duration": {
                                         "type": "instantaneous"
                                     },

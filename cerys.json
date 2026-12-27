@@ -82,30 +82,50 @@
             }
         },
         "proficiencies": {
-            "weapons": ["battleaxe", "handaxe", "lighthammer", "warhammer"],
-            "tools": ["brewer"],
-            "languages": ["common", "dwarvish"],
+            "weapons": [
+                "battleaxe",
+                "handaxe",
+                "lighthammer",
+                "warhammer"
+            ],
+            "tools": [
+                "brewer"
+            ],
+            "languages": [
+                "common",
+                "dwarvish"
+            ],
             "armour": []
         },
         "traits": [
             {
                 "name": "Darkvision",
-                "tags": ["combat", "narrative"],
+                "tags": [
+                    "combat",
+                    "narrative"
+                ],
                 "description": "Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
             },
             {
                 "name": "Dwarven Resilience",
-                "tags": ["combat", "narrative"],
+                "tags": [
+                    "combat",
+                    "narrative"
+                ],
                 "description": "You have advantage on saving throws against poison, and you have resistance against poison damage."
             },
             {
                 "name": "Stonecunning",
-                "tags": ["narrative"],
+                "tags": [
+                    "narrative"
+                ],
                 "description": "Whenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus."
             },
             {
                 "name": "Dwarven Toughness",
-                "tags": ["buff"],
+                "tags": [
+                    "buff"
+                ],
                 "description": "Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.",
                 "effect": {
                     "maxhp": {
@@ -136,7 +156,9 @@
         "traits": [
             {
                 "name": "Position of Privilege",
-                "tags": ["narrative"],
+                "tags": [
+                    "narrative"
+                ],
                 "description": "Thanks to your noble birth, people are inclined to think the best of you. You are welcome in high society, and people assume you have the right to be wherever you are. The common folk make every effort to accommodate you and avoid your displeasure, and other people of high birth treat you as a member of the same social sphere. You can secure an audience with a local noble if you need to."
             }
         ]
@@ -156,15 +178,15 @@
                     },
                     "proficiencies": {
                         "armour": [
-                            "light", 
-                            "medium", 
+                            "light",
+                            "medium",
                             "shields"
                         ],
                         "weapons": [
                             "simple"
                         ],
                         "saves": [
-                            "int", 
+                            "int",
                             "wis"
                         ],
                         "tools": [
@@ -184,7 +206,10 @@
                     "traits": [
                         {
                             "name": "Ritual Casting",
-                            "tags": ["combat", "narrative"],
+                            "tags": [
+                                "combat",
+                                "narrative"
+                            ],
                             "description": "You can cast a druid spell as a ritual if that spell has the ritual tag and you have the spell prepared."
                         }
                     ],
@@ -197,11 +222,10 @@
                             {
                                 "name": "Druidcraft",
                                 "level": "cantrip",
-                                "range": {
-                                    "distance": 30,
-                                    "aoe": {
-                                        "cube": 5
-                                    }
+                                "distance": 30,
+                                "aoe": {
+                                    "type": "cube",
+                                    "size": 5
                                 },
                                 "time": {
                                     "type": "action",
@@ -220,11 +244,9 @@
                             {
                                 "name": "Magic Stone",
                                 "level": "cantrip",
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "targets": 3
-                                    }
+                                "distance": 60,
+                                "aoe": {
+                                    "targets": 3
                                 },
                                 "time": {
                                     "type": "bonusaction",
@@ -253,11 +275,10 @@
                                     "V",
                                     "S"
                                 ],
-                                "range": {
-                                    "distance": "self",
-                                    "aoe": {
-                                        "radius": 10
-                                    }
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 10
                                 },
                                 "time": {
                                     "type": "action",
@@ -277,11 +298,10 @@
                                     "V",
                                     "S"
                                 ],
-                                "range": {
-                                    "distance": 120,
-                                    "aoe": {
-                                        "radius": 20
-                                    }
+                                "distance": 120,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 20
                                 },
                                 "time": {
                                     "type": "action",
@@ -300,12 +320,14 @@
                                 "name": "Cure Wounds",
                                 "level": "first",
                                 "school": "evocation",
-                                "components": ["V", "S"],
-                                "range": {
-                                    "distance": "touch",
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "components": [
+                                    "V",
+                                    "S"
+                                ],
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "touch",
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -321,12 +343,12 @@
                                 "name": "Healing Word",
                                 "level": "first",
                                 "school": "evocation",
-                                "components": ["V"],
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "components": [
+                                    "V"
+                                ],
+                                "distance": 60,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "bonusaction",
@@ -377,12 +399,15 @@
                                 "name": "Spike Growth",
                                 "level": "second",
                                 "school": "transmutation",
-                                "components": ["V", "S", "M"],
-                                "range": {
-                                    "distance": 150,
-                                    "aoe": {
-                                        "radius": 20
-                                    }
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
+                                "distance": 150,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 20
                                 },
                                 "time": {
                                     "type": "action",
@@ -415,12 +440,14 @@
                                 "name": "Summon Beast",
                                 "level": "second",
                                 "school": "conjuration",
-                                "components": ["V", "S", "M"],
-                                "range": {
-                                    "distance": 90,
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
+                                "distance": 90,
+                                "aoe": {
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -461,12 +488,15 @@
                                 "name": "Shillelagh",
                                 "level": "cantrip",
                                 "school": "transmutation",
-                                "components": ["V", "S", "M"],
-                                "range": {
-                                    "distance": "touch",
-                                    "aoe": {
-                                        "targets": 1
-                                    }
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "touch",
+                                    "targets": 1
                                 },
                                 "time": {
                                     "type": "bonusaction",
@@ -486,14 +516,17 @@
                                 "name": "Gust of Wind",
                                 "level": "second",
                                 "school": "evocation",
-                                "components": ["V", "S", "M"],
-                                "range": {
-                                    "distance": "self",
-                                    "aoe": {
-                                        "line": {
-                                            "wide": 10,
-                                            "long": 60
-                                        }
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "line",
+                                    "size": {
+                                        "wide": 10,
+                                        "long": 60
                                     }
                                 },
                                 "time": {
@@ -526,12 +559,13 @@
                                 "name": "Aura of Vitality",
                                 "level": "third",
                                 "school": "evocation",
-                                "components": ["V"],
-                                "range": {
-                                    "distance": "self",
-                                    "aoe": {
-                                        "radius": 30
-                                    }
+                                "components": [
+                                    "V"
+                                ],
+                                "distance": 0,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 30
                                 },
                                 "time": {
                                     "type": "action",
@@ -563,14 +597,16 @@
                                 "name": "Call Lightning",
                                 "level": "third",
                                 "school": "conjuration",
-                                "components": ["V", "S"],
-                                "range": {
-                                    "distance": 120,
-                                    "aoe": {
-                                        "cylinder": {
-                                            "long": 10,
-                                            "wide": 60
-                                        }
+                                "components": [
+                                    "V",
+                                    "S"
+                                ],
+                                "distance": 120,
+                                "aoe": {
+                                    "type": "cylinder",
+                                    "size": {
+                                        "long": 10,
+                                        "wide": 60
                                     }
                                 },
                                 "time": {
@@ -604,12 +640,13 @@
                                 "name": "Conjure Minor Elementals",
                                 "level": "fourth",
                                 "school": "conjuration",
-                                "components": ["V", "S"],
-                                "range": {
-                                    "distance": 90,
-                                    "aoe": {
-                                        "targets": 8
-                                    }
+                                "components": [
+                                    "V",
+                                    "S"
+                                ],
+                                "distance": 90,
+                                "aoe": {
+                                    "targets": 8
                                 },
                                 "time": {
                                     "type": "action",
@@ -650,12 +687,15 @@
                                 "name": "Wither and Bloom",
                                 "level": "second",
                                 "school": "necromancy",
-                                "components": ["V", "S", "M"],
-                                "range": {
-                                    "distance": 60,
-                                    "aoe": {
-                                        "radius": 10
-                                    }
+                                "components": [
+                                    "V",
+                                    "S",
+                                    "M"
+                                ],
+                                "distance": 60,
+                                "aoe": {
+                                    "type": "radius",
+                                    "size": 10
                                 },
                                 "time": {
                                     "type": "action",
@@ -702,12 +742,14 @@
                                     "name": "Guidance",
                                     "level": "cantrip",
                                     "school": "divination",
-                                    "components": ["V", "S"],
-                                    "range": {
-                                        "distance": "touch",
-                                        "aoe": {
-                                            "targets": 1
-                                        }
+                                    "components": [
+                                        "V",
+                                        "S"
+                                    ],
+                                    "distance": 0,
+                                    "aoe": {
+                                        "type": "touch",
+                                        "targets": 1
                                     },
                                     "time": {
                                         "type": "action",
@@ -727,12 +769,13 @@
                                     "name": "Guiding Bolt",
                                     "level": "first",
                                     "school": "evocation",
-                                    "components": ["V", "S"],
-                                    "range": {
-                                        "distance": 120,
-                                        "aoe": {
-                                            "targets": 1
-                                        }
+                                    "components": [
+                                        "V",
+                                        "S"
+                                    ],
+                                    "distance": 120,
+                                    "aoe": {
+                                        "targets": 1
                                     },
                                     "time": {
                                         "type": "action",
@@ -766,7 +809,9 @@
                         "traits": [
                             {
                                 "name": "Floral Omen",
-                                "tags": ["narrative"],
+                                "tags": [
+                                    "narrative"
+                                ],
                                 "description": "Whenever you finish a long rest, you can toss petals in the air and consult them for omens. When you do so, roll a die. Until you finish your next long rest, you gain access to a special reaction based on whether you rolled an even or an odd number on the die:\n- **Weal (even).** Whenever a creature you can see within 30 feet of you is about to make an attack roll, a saving throw, or an ability check, you can use your reaction to roll a d6 and add the number rolled to the total.\n- **Woe (odd).** Whenever a creature you can see within 30 feet of you is about to make an attack roll, a saving throw, or an ability check, you can use your reaction to roll a d6 and subtract the number rolled from the total."
                             }
                         ],
