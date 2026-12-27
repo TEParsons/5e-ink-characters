@@ -231,7 +231,8 @@
                                 "level": "cantrip",
                                 "distance": 60,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -252,7 +253,8 @@
                                 "level": "cantrip",
                                 "distance": 10,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -276,7 +278,7 @@
                             {
                                 "name": "Color Spray",
                                 "level": "first",
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
                                     "type": "cone",
                                     "size": 15
@@ -301,7 +303,8 @@
                                 "level": "first",
                                 "distance": 60,
                                 "aoe": {
-                                    "targets": 5
+                                    "type": "targets",
+                                    "size": 5
                                 },
                                 "time": {
                                     "type": "reaction",
@@ -323,7 +326,7 @@
                             {
                                 "name": "Thunderwave",
                                 "level": "first",
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
                                     "type": "cube",
                                     "size": 15
@@ -420,7 +423,8 @@
                                 "level": "first",
                                 "distance": 60,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -464,7 +468,8 @@
                                 "level": "second",
                                 "distance": 30,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -595,7 +600,8 @@
                                 "level": "third",
                                 "distance": 120,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -643,7 +649,7 @@
                             {
                                 "name": "Fear",
                                 "level": "third",
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
                                     "type": "cone",
                                     "size": 30
@@ -733,7 +739,7 @@
                                 "level": "second",
                                 "distance": 60,
                                 "aoe": {
-                                    "targets": "*",
+                                    "type": "targets",
                                     "requires": [
                                         "visible"
                                     ]
@@ -802,7 +808,8 @@
                                 "level": "fifth",
                                 "distance": 120,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -871,7 +878,8 @@
                                     "description": "One Humanoid you can see within range makes a Wisdom saving throw. It does so with Advantage if you or your allies are fighting it. On a failed save, the target has the Charmed condition until the spell ends or until you or your allies damage it. The Charmed creature is Friendly to you. When the spell ends, the target knows it was Charmed by you.\nUsing a Higher-Level Spell Slot. You can target one additional creature for each spell slot level above 1.",
                                     "distance": 30,
                                     "aoe": {
-                                        "targets": 1
+                                        "type": "targets",
+                                        "size": 1
                                     }
                                 },
                                 {
@@ -893,9 +901,10 @@
                                     },
                                     "school": "illusion",
                                     "description": "Three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it's impossible to track which image is real.\nEach time a creature hits you with an attack roll during the spell's duration, roll a d6 for each of your remaining duplicates. If any of the d6s rolls a 3 or higher, one of the duplicates is hit instead of you, and the duplicate is destroyed. The duplicates otherwise ignore all other damage and effects. The spell ends when all three duplicates are destroyed.\nA creature is unaffected by this spell if it has the Blinded condition, Blindsight, or Truesight.",
-                                    "distance": 0,
+                                    "distance": "self",
                                     "aoe": {
-                                        "type": "self"
+                                        "type": "targets",
+                                        "size": 1
                                     }
                                 }
                             ]
@@ -944,7 +953,8 @@
                                     "level": "first",
                                     "distance": 60,
                                     "aoe": {
-                                        "targets": 1
+                                        "type": "targets",
+                                        "size": 1
                                     },
                                     "time": {
                                         "type": "action",

@@ -82,7 +82,7 @@
                 {
                     "name": "Gust of Wind",
                     "level": "second",
-                    "distance": 0,
+                    "distance": "self",
                     "aoe": {
                         "type": "line",
                         "size": {
@@ -146,7 +146,8 @@
                     "level": "cantrip",
                     "distance": 60,
                     "aoe": {
-                        "targets": 1
+                        "type": "targets",
+                        "size": 1
                     },
                     "time": {
                         "type": "action",
@@ -167,7 +168,8 @@
                     "level": "cantrip",
                     "distance": 120,
                     "aoe": {
-                        "targets": 1
+                        "type": "targets",
+                        "size": 1
                     },
                     "time": {
                         "type": "action",
@@ -282,7 +284,8 @@
                                 },
                                 "distance": 60,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "components": [
                                     "V"
@@ -300,10 +303,10 @@
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "distance": 0,
+                                "distance": "touch",
                                 "aoe": {
-                                    "type": "touch",
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "components": [
                                     "V",
@@ -322,10 +325,10 @@
                                     "type": "bonusaction",
                                     "amount": 1
                                 },
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
-                                    "type": "self",
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "components": [
                                     "V"
@@ -384,7 +387,7 @@
                                     "type": "action",
                                     "amount": 1
                                 },
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
                                     "type": "radius",
                                     "size": 30
@@ -451,10 +454,10 @@
                                 {
                                     "name": "Protection from Evil and Good",
                                     "level": "first",
-                                    "distance": 0,
+                                    "distance": "touch",
                                     "aoe": {
-                                        "type": "touch",
-                                        "targets": 1
+                                        "type": "targets",
+                                        "size": 1
                                     },
                                     "time": {
                                         "type": "action",
@@ -483,7 +486,8 @@
                                     },
                                     "distance": 60,
                                     "aoe": {
-                                        "targets": 1
+                                        "type": "targets",
+                                        "size": 1
                                     },
                                     "components": [
                                         "V",

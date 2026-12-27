@@ -246,7 +246,8 @@
                                 "level": "cantrip",
                                 "distance": 60,
                                 "aoe": {
-                                    "targets": 3
+                                    "type": "targets",
+                                    "size": 3
                                 },
                                 "time": {
                                     "type": "bonusaction",
@@ -275,7 +276,7 @@
                                     "V",
                                     "S"
                                 ],
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
                                     "type": "radius",
                                     "size": 10
@@ -324,10 +325,10 @@
                                     "V",
                                     "S"
                                 ],
-                                "distance": 0,
+                                "distance": "touch",
                                 "aoe": {
-                                    "type": "touch",
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -348,7 +349,8 @@
                                 ],
                                 "distance": 60,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "bonusaction",
@@ -447,7 +449,8 @@
                                 ],
                                 "distance": 90,
                                 "aoe": {
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "action",
@@ -493,10 +496,10 @@
                                     "S",
                                     "M"
                                 ],
-                                "distance": 0,
+                                "distance": "touch",
                                 "aoe": {
-                                    "type": "touch",
-                                    "targets": 1
+                                    "type": "targets",
+                                    "size": 1
                                 },
                                 "time": {
                                     "type": "bonusaction",
@@ -521,7 +524,7 @@
                                     "S",
                                     "M"
                                 ],
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
                                     "type": "line",
                                     "size": {
@@ -562,7 +565,7 @@
                                 "components": [
                                     "V"
                                 ],
-                                "distance": 0,
+                                "distance": "self",
                                 "aoe": {
                                     "type": "radius",
                                     "size": 30
@@ -646,7 +649,8 @@
                                 ],
                                 "distance": 90,
                                 "aoe": {
-                                    "targets": 8
+                                    "type": "targets",
+                                    "size": 8
                                 },
                                 "time": {
                                     "type": "action",
@@ -746,10 +750,10 @@
                                         "V",
                                         "S"
                                     ],
-                                    "distance": 0,
+                                    "distance": "touch",
                                     "aoe": {
-                                        "type": "touch",
-                                        "targets": 1
+                                        "type": "targets",
+                                        "size": 1
                                     },
                                     "time": {
                                         "type": "action",
@@ -775,7 +779,8 @@
                                     ],
                                     "distance": 120,
                                     "aoe": {
-                                        "targets": 1
+                                        "type": "targets",
+                                        "size": 1
                                     },
                                     "time": {
                                         "type": "action",
