@@ -183,7 +183,16 @@
                             "shields"
                         ],
                         "weapons": [
-                            "simple"
+                            "club",
+                            "dagger",
+                            "dart",
+                            "javelin",
+                            "mace",
+                            "quarterstaff",
+                            "scimitar",
+                            "sickle",
+                            "sling",
+                            "spear"
                         ],
                         "saves": [
                             "int",
@@ -198,7 +207,6 @@
                         "skills": {
                             "set": {
                                 "arcana": 1,
-                                "history": 1,
                                 "nature": 1
                             }
                         }
@@ -244,7 +252,7 @@
                             {
                                 "name": "Magic Stone",
                                 "level": "cantrip",
-                                "distance": 60,
+                                "distance": "touch",
                                 "aoe": {
                                     "type": "targets",
                                     "size": 3
@@ -309,7 +317,7 @@
                                     "amount": 1
                                 },
                                 "duration": {
-                                    "type": "dispell",
+                                    "type": "concentration",
                                     "maximum": {
                                         "hours": 1
                                     }
@@ -377,6 +385,7 @@
                             "description": "Starting at second level, you can use your action to magically assume the shape of a beast that you have seen before. You can use this feature twice.",
                             "add": 2,
                             "refresh": {
+                                "shortrest": "*",
                                 "longrest": "*"
                             }
                         }
@@ -653,8 +662,10 @@
                                     "size": 8
                                 },
                                 "time": {
-                                    "type": "action",
-                                    "amount": 1
+                                    "type": "time",
+                                    "amount": {
+                                        "minutes": 1
+                                    }
                                 },
                                 "duration": {
                                     "type": "concentration",
@@ -941,7 +952,7 @@
                                 "amount": 1
                             },
                             "weapontype": "simple",
-                            "attackstat": "str",
+                            "attackstat": "dex",
                             "distance": {
                                 "reach": 0,
                                 "range": 30,
