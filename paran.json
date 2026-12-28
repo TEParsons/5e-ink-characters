@@ -21,7 +21,8 @@
         "pools": {
             "lay-on-hands": 0,
             "paladin-smite": 0,
-            "channel-divinity": 0
+            "channel-divinity": 0,
+            "magic-initiate": 0
         },
         "hitdice": {
             "paladin": 0
@@ -43,7 +44,9 @@
         "subtype": "",
         "size": "medium",
         "proficiencies": {
-            "weapons": [],
+            "weapons": [
+                "unarmed"
+            ],
             "tools": [],
             "languages": [
                 "common",
@@ -67,14 +70,32 @@
             }
         },
         "traits": [],
-        "actions": [
+        "actions": [],
+        "attacks": [
             {
                 "name": "Talons",
                 "time": {
                     "type": "action",
                     "amount": 1
                 },
-                "description": "***Talons** Melee Attack:* -1 to hit, reach 5ft. *Hit:* 1d4 - 1 slashing damage."
+                "description": "",
+                "weapontype": "unarmed",
+                "attackstat": "dex",
+                "distance": {
+                    "reach": 5,
+                    "range": 0,
+                    "maxrange": 0
+                },
+                "damage": [
+                    {
+                        "type": "slashing",
+                        "dice": {
+                            "die": "d6",
+                            "quantity": 1
+                        },
+                        "modifier": true
+                    }
+                ]
             }
         ],
         "casting": {
@@ -137,9 +158,6 @@
             ]
         },
         "casting": {
-            "spellslots": {
-                "first": 1
-            },
             "cantrips": [
                 {
                     "name": "Ray of Frost",
@@ -213,7 +231,27 @@
                     "school": "conjuration"
                 }
             ]
-        }
+        },
+        "pools": {
+            "magic-initiate": {
+                "name": "Magic Initiate: Fog Cloud",
+                "add": 1,
+                "refresh": {
+                    "longrest": "*"
+                }
+            }
+        },
+        "actions": [
+            {
+                "name": "Magic Initiate: Fog Cloud",
+                "time": {
+                    "type": "action",
+                    "amount": 1
+                },
+                "pool": "magic-initiate",
+                "description": "Cast Fog Cloud once without a spell slot. Refreshes on a long rest. You can also cast it with your spell slots."
+            }
+        ]
     },
     "custom": {},
     "class": {
@@ -232,6 +270,7 @@
                         "armour": [
                             "light",
                             "medium",
+                            "heavy",
                             "shields"
                         ],
                         "weapons": [
@@ -336,7 +375,7 @@
                                 "duration": {
                                     "type": "instantaneous"
                                 },
-                                "school": "abjuration",
+                                "school": "evocation",
                                 "description": "Must be used immediately after hitting a target with a Melee weapon or an Unarmed Strike. The target takes an extra 2d8 Radiant damage from the attack. The damage increases by 1d8 if the target is a Fiend or an Undead.\nUsing a Higher-Level Spell Slot. The damage increases by 1d8 for each spell slot level above 1."
                             }
                         ]
@@ -371,7 +410,7 @@
                     ],
                     "traits": [
                         {
-                            "name": "Weapon Mastery: Archery",
+                            "name": "Fighting Style: Archery",
                             "tags": [
                                 "combat"
                             ],
@@ -385,7 +424,10 @@
                                 "level": "first",
                                 "time": {
                                     "type": "action",
-                                    "amount": 1
+                                    "amount": 1,
+                                    "ritual": {
+                                        "minutes": 10
+                                    }
                                 },
                                 "distance": "self",
                                 "aoe": {
@@ -399,7 +441,7 @@
                                 "duration": {
                                     "type": "concentration",
                                     "maximum": {
-                                        "minutes": 1
+                                        "minutes": 10
                                     }
                                 },
                                 "school": "divination",
@@ -481,7 +523,7 @@
                                     "name": "Shield of Faith",
                                     "level": "first",
                                     "time": {
-                                        "type": "action",
+                                        "type": "bonusaction",
                                         "amount": 1
                                     },
                                     "distance": 60,
@@ -555,15 +597,12 @@
                             },
                             "description": "",
                             "weapontype": "simple",
+                            "mastery": "slow",
                             "attackstat": "dex",
                             "distance": {
                                 "reach": 5,
                                 "range": 80,
-                                "maxrange": 320,
-                                "thrown": {
-                                    "range": 20,
-                                    "maxrange": 60
-                                }
+                                "maxrange": 320
                             },
                             "damage": [
                                 {
@@ -605,15 +644,12 @@
                             },
                             "description": "",
                             "weapontype": "martial",
+                            "mastery": "vex",
                             "attackstat": "dex",
                             "distance": {
                                 "reach": 5,
                                 "range": 0,
-                                "maxrange": 0,
-                                "thrown": {
-                                    "range": 20,
-                                    "maxrange": 60
-                                }
+                                "maxrange": 0
                             },
                             "damage": [
                                 {
@@ -636,7 +672,7 @@
                     "lb": 2
                 },
                 "cost": {
-                    "gp": 3
+                    "sp": 5
                 },
                 "quantity": null,
                 "description": "A wooden shaft for throwing or piercing.",
@@ -651,6 +687,7 @@
                             },
                             "description": "",
                             "weapontype": "simple",
+                            "mastery": "slow",
                             "attackstat": "str",
                             "distance": {
                                 "reach": 5,
